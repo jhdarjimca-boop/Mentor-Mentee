@@ -1,0 +1,7 @@
+google-genai
+python-dotenv
+gspread
+google-auth
+streamlit
+pandas
+plotly
